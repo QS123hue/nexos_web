@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexos - 企业智能决策基础设施</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"微软雅黑",sans-serif;}
+        :root{
+            --主色:#0A2463;
+            --蓝色:#3B82F6;
+            --青色:#00F5D4;
+            --浅灰:#f5f7ff;
+            --深色:#111827;
+        }
+        body{color:#333;line-height:1.8;}
+
+        /* 导航栏 */
+        header{
+            background:var(--主色);
+            padding:1rem 5%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            position:sticky;
+            top:0;
+            z-index:999;
+        }
+        .logo{font-size:1.8rem;font-weight:bold;color:#fff;}
+        nav a{
+            color:#fff;
+            text-decoration:none;
+            margin:0 12px;
+            transition:0.3s;
+        }
+        nav a:hover{color:var(--青色);}
+        .按钮{
+            background:var(--蓝色);
+            color:#fff;
+            padding:8px 22px;
+            border-radius:30px;
+            text-decoration:none;
+            transition:0.3s;
+        }
+        .按钮:hover{background:var(--青色);color:#000;}
+
+        /* 首屏区域 */
+        .首屏{
+            background:linear-gradient(rgba(10,36,99,0.92),rgba(10,36,99,0.85));
+            min-height:90vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            padding:0 5%;
+            color:#fff;
+        }
+        .首屏 h1{font-size:4rem;margin-bottom:12px;}
+        .首屏 h2{font-size:1.5rem;font-weight:400;margin-bottom:20px;color:#e2e8f0;}
+        .首屏 p{max-width:650px;margin-bottom:35px;opacity:0.95;font-size:1.05rem;}
+        .首屏按钮 a{margin-right:18px;}
+
+        /* 通用区块 */
+        section{padding:80px 5%;}
+        .区块标题{text-align:center;font-size:2.2rem;color:var(--主色);margin-bottom:50px;}
+
+        /* 产品卡片 */
+        .产品列表{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;}
+        .产品卡片{
+            padding:35px;
+            border-radius:16px;
+            box-shadow:0 4px 20px #e8edf8;
+            transition:0.3s ease;
+            background:#fff;
+        }
+        .产品卡片:hover{transform:translateY(-10px);}
+        .产品卡片 h3{color:var(--主色);margin-bottom:15px;font-size:1.3rem;}
+
+        /* 解决方案 */
+        .方案列表{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;}
+        .方案项{text-align:center;padding:30px 20px;border-radius:12px;background:#fff;box-shadow:0 4px 15px #f0f3fa;}
+        .方案项 h3{color:var(--主色);margin-bottom:10px;}
+
+        /* 优势板块 */
+        .优势列表{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:25px;margin-top:40px;}
+        .优势项{text-align:center;padding:25px;}
+        .优势项 h4{color:var(--主色);margin:12px 0;}
+
+        /* 页脚 */
+        footer{
+            background:var(--深色);
+            color:#aaa;
+            text-align:center;
+            padding:50px 0;
+        }
+        footer a{color:var(--蓝色);text-decoration:none;margin:0 10px;}
+
+        /* 适配手机 */
+        @media(max-width:768px){
+            .首屏 h1{font-size:2.5rem;}
+            nav{display:none;}
+        }
+    </style>
+</head>
+<body>
+
+<!-- 导航栏 -->
+<header>
+    <div class="logo">Nexos</div>
+    <nav>
+        <a href="#首页">首页</a>
+        <a href="#产品">核心产品</a>
+        <a href="#方案">行业方案</a>
+        <a href="#关于我们">关于我们</a>
+        <a href="#联系我们">联系我们</a>
+        <!-- 导航栏立即开启跳转网盘链接 -->
+        <a href="https://pan.baidu.com/s/1rOTIOcQaLVpB6pxuOcblmA?pwd=qwer" class="按钮">立即开启</a>
+    </nav>
+</header>
+
+<!-- 首屏 -->
+<section class="首屏" id="首页">
+    <h1>Nexos</h1>
+    <h2>面向人工智能时代的企业决策基础设施</h2>
+    <p>传统系统管理资源，Nexos 管理决策。我们搭建企业智能底层架构，统一数据、系统与智能决策能力，帮助企业在 AI 时代实现可控、稳定、持续进化的数字化升级。</p>
+    <div class="首屏按钮">
+        <a href="#" class="按钮">了解理念</a>
+        <a href="#" class="按钮">查看架构</a>
+    </div>
+</section>
+
+<!-- 关于我们 -->
+<section id="关于我们">
+    <h2 class="区块标题">关于 Nexos</h2>
+    <p style="max-width:900px;margin:0 auto;text-align:center;font-size:1.1rem;">
+        Nexos 是专注企业级智能决策基础设施的科技品牌。我们聚焦 AI 与企业数字化融合，通过统一架构打通多系统数据、流程与智能决策，为中大型企业提供安全、高效、可迭代的数字化底层能力，助力企业实现智能化、自动化、合规化运营。
+    </p>
+
+    <div class="优势列表">
+        <div class="优势项">
+            <h4>决策中心化</h4>
+            <p>一套平台统一管控企业核心业务决策</p>
+        </div>
+        <div class="优势项">
+            <h4>AI 原生架构</h4>
+            <p>底层适配大模型与智能体自动化能力</p>
+        </div>
+        <div class="优势项">
+            <h4>无缝集成</h4>
+            <p>不替换原有系统，快速对接存量业务</p>
+        </div>
+        <div class="优势项">
+            <h4>安全合规</h4>
+            <p>全程可追溯、可审计、数据可控</p>
+        </div>
+    </div>
+</section>
+
+<!-- 核心产品 -->
+<section id="产品" style="background:#f8f9ff;">
+    <h2 class="区块标题">核心产品体系</h2>
+    <div class="产品列表">
+        <div class="产品卡片">
+            <h3>NexOS 核心决策系统</h3>
+            <p>企业级智能决策操作系统，整合规则引擎、AI 调度、流程治理，统一管控财务、人力、供应链、客户等全业务体系，实现业务自动化决策。</p>
+        </div>
+        <div class="产品卡片">
+            <h3>NexAI 智能助手</h3>
+            <p>零代码企业 AI 智能体，支持销售、法务、人事、运营、风控多场景部署，自动执行分析、研判、汇总、通知等重复性工作。</p>
+        </div>
+        <div class="产品卡片">
+            <h3>NexConnect 集成中台</h3>
+            <p>安全企业集成平台，快速对接各类办公、业务、数据库系统，统一数据口径，保障数据安全与合规流转。</p>
+        </div>
+    </div>
+</section>
+
+<!-- 行业解决方案 -->
+<section id="方案">
+    <h2 class="区块标题">行业解决方案</h2>
+    <div class="方案列表">
+        <div class="方案项">
+            <h3>金融科技</h3>
+            <p>智能风控、合规审核、投研分析、流程自动化</p>
+        </div>
+        <div class="方案项">
+            <h3>智能制造</h3>
+            <p>供应链协同、产能预测、设备运维、质量管控</p>
+        </div>
+        <div class="方案项">
+            <h3>能源基建</h3>
+            <p>资产优化、能耗管理、碳中和规划、项目管控</p>
+        </div>
+        <div class="方案项">
+            <h3>医疗健康</h3>
+            <p>辅助诊疗、运营提效、数据合规、病案管理</p>
+        </div>
+    </div>
+</section>
+
+<!-- 联系我们 -->
+<section id="联系我们" style="background:#f8f9ff;">
+    <h2 class="区块标题">联系我们</h2>
+    <div style="text-align:center;font-size:1.1rem;">
+        <p>邮箱：hello@nexos.tech</p>
+        <p style="margin-top:10px;">办公地点：上海 · 伦敦 · 新加坡</p>
+    </div>
+</section>
+
+<!-- 页脚 -->
+<footer>
+    <p>Nexos © 2026 版权所有</p>
+    <div style="margin-top:15px;">
+        <a href="#">隐私政策</a>
+        <a href="#">服务条款</a>
+    </div>
+</footer>
+
+</body>
+</html>
